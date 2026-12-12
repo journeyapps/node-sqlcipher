@@ -7,9 +7,9 @@
 Start from an official SQLCipher release tarball or a release tag, then build the amalgamation source.
 
 ```
-curl -L https://github.com/sqlcipher/sqlcipher/archive/refs/tags/v4.14.0.tar.gz -o sqlcipher.tar.gz
+curl -L https://github.com/sqlcipher/sqlcipher/archive/refs/tags/v4.20.0.tar.gz -o sqlcipher.tar.gz
 tar xf sqlcipher.tar.gz
-cd sqlcipher-4.14.0
+cd sqlcipher-4.20.0
 ./configure --enable-all --disable-tcl
 make sqlite3.c
 ```
